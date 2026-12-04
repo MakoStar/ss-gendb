@@ -145,11 +145,11 @@
   },
   "121": {
     "id": 121,
-    "cnName": "",
-    "enName": "",
-    "jpName": "",
-    "krName": "",
-    "twName": "",
+    "cnName": "枫",
+    "enName": "Kaede",
+    "jpName": "カエデ",
+    "krName": "카에데",
+    "twName": "楓",
     "ver": "2.2.0"
   },
   "123": {
@@ -514,11 +514,11 @@
   },
   "177": {
     "id": 177,
-    "cnName": "",
-    "enName": "",
-    "jpName": "",
-    "krName": "",
-    "twName": "",
+    "cnName": "希尔弗",
+    "enName": "Sylphid",
+    "jpName": "シルフィード",
+    "krName": "실피드",
+    "twName": "希爾弗",
     "ver": "2.2.0"
   }
 }

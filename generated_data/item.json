@@ -343,6 +343,14 @@
         "type": "Char",
         "rarity": "SR"
     },
+    "121": {
+        "id": 121,
+        "name": "枫",
+        "desc": "邀请「枫」加入队伍的凭证",
+        "literary": "午后的晾衣架，香皂与阳光的味道交融。\n少女用无声的守候，悄悄筑起了一座可供风儿落脚的港湾。",
+        "type": "Char",
+        "rarity": "SSR"
+    },
     "123": {
         "id": 123,
         "name": "杏子",
@@ -854,6 +862,14 @@
         "literary": "舍弃姓氏，背负过去，规划未来，\u000b没有丝毫怨言的逆行者早已习惯了迎风而上。",
         "type": "CharShard",
         "rarity": "SR"
+    },
+    "1210": {
+        "id": 1210,
+        "name": "枫的心钥",
+        "desc": "用于激活旅人的天赋。",
+        "literary": "午后的晾衣架，香皂与阳光的味道交融。\n少女用无声的守候，悄悄筑起了一座可供风儿落脚的港湾。",
+        "type": "CharShard",
+        "rarity": "SSR"
     },
     "1230": {
         "id": 1230,
@@ -1446,6 +1462,22 @@
         "literary": "思维缜密，计算严谨，动作标准。\u000b冲刺，起跳，扣杀，一切都如计划执行，可身体却跟不上思考。\u000b——嗯？人气榜第一又是什么意思啦！？",
         "type": "CharacterSkin",
         "rarity": "SR"
+    },
+    "12101": {
+        "id": 12101,
+        "name": "枫-基础形象",
+        "desc": "",
+        "literary": "",
+        "type": "CharacterSkin",
+        "rarity": "SSR"
+    },
+    "12102": {
+        "id": 12102,
+        "name": "枫-觉醒形象",
+        "desc": "",
+        "literary": "",
+        "type": "CharacterSkin",
+        "rarity": "SSR"
     },
     "12301": {
         "id": 12301,
@@ -3412,6 +3444,14 @@
         "name": "指南针",
         "desc": "「执笔展卷，勾勒未名之境」活动中积极参与获得的代币，可用于在活动商店中兑换道具！",
         "literary": "循着海风与星辉校准方向，穿越风暴与迷雾，为迷航者指出归港的航线。",
+        "type": "Item",
+        "rarity": "SR"
+    },
+    "73119": {
+        "id": 73119,
+        "name": "百花甜酿",
+        "desc": "「百花缭乱，甜酿飘香」活动中积极参与获得的代币，可用于在活动商店中兑换道具！",
+        "literary": "每一滴甜酿，都来自永不凋谢的花田，也承载着酿造师们的热情。",
         "type": "Item",
         "rarity": "SR"
     },
@@ -6271,6 +6311,14 @@
         "type": "Honor",
         "rarity": "SSR"
     },
+    "112121": {
+        "id": 112121,
+        "name": "微醺的秘密",
+        "desc": "解锁荣誉称号「微醺的秘密」",
+        "literary": "与旅人枫友谊的证明！",
+        "type": "Honor",
+        "rarity": "SSR"
+    },
     "112123": {
         "id": 112123,
         "name": "荣誉队员",
@@ -6492,6 +6540,14 @@
         "name": "若如初见",
         "desc": "解锁荣誉称号「若如初见」",
         "literary": "与旅人尘沙（源初）友谊的证明！",
+        "type": "Honor",
+        "rarity": "SSR"
+    },
+    "113011": {
+        "id": 113011,
+        "name": "第1赛季 巡回擂台王",
+        "desc": "解锁荣誉称号「第1赛季 巡回擂台王」",
+        "literary": "在「心危擂台·巅峰巡回」第1赛季称霸擂台的证明！",
         "type": "Honor",
         "rarity": "SSR"
     },
@@ -6924,6 +6980,14 @@
         "name": "执笔展卷，勾勒未名之境",
         "desc": "解锁荣誉称号「执笔展卷，勾勒未名之境」",
         "literary": "在「执笔展卷，勾勒未名之境」活动中收获满满的证明！",
+        "type": "Honor",
+        "rarity": "SSR"
+    },
+    "116019": {
+        "id": 116019,
+        "name": "百花缭乱，甜酿飘香",
+        "desc": "解锁荣誉称号「百花缭乱，甜酿飘香」",
+        "literary": "在「百花缭乱，甜酿飘香」活动中收获满满的证明！",
         "type": "Honor",
         "rarity": "SSR"
     },
@@ -7579,6 +7643,14 @@
         "id": 120006,
         "name": "沙滩寻宝铲",
         "desc": "<幸运寻宝铲>活动相关道具",
+        "literary": "据说能带来好运的寻宝铲——可惜不是那么耐用。",
+        "type": "Item",
+        "rarity": "R"
+    },
+    "120007": {
+        "id": 120007,
+        "name": "花香寻宝铲",
+        "desc": "<百花缭乱，甜酿飘香>活动相关道具",
         "literary": "据说能带来好运的寻宝铲——可惜不是那么耐用。",
         "type": "Item",
         "rarity": "R"
@@ -8879,6 +8951,22 @@
         "type": "Disc",
         "rarity": "SSR"
     },
+    "214070": {
+        "id": 214070,
+        "name": "乐在其中",
+        "desc": "",
+        "literary": "无论是嘈杂的工地，还是忙碌的餐厅，\n抑或人来人往的柜台、微醺的梦中……\n那些与汗水相伴的季节早已远去。\n身后两个小小的身影，已成了了不起的旅人。\n如今的屋檐下，又多了一位新的家人。\n回望这一切，少女如是说道——\n她们的笑容，便是我的幸福。\n为了重要之人而奔波。\n乐在其中。",
+        "type": "Disc",
+        "rarity": "SSR"
+    },
+    "214071": {
+        "id": 214071,
+        "name": "欢迎回家",
+        "desc": "",
+        "literary": "推开协会之家大门的前一秒，\n枫才意识到，自己一路上念着的，\n原来只是那句再熟悉不过的——\n\"欢迎回家。\"",
+        "type": "Disc",
+        "rarity": "SSR"
+    },
     "221001": {
         "id": 221001,
         "name": "朝霭曲调",
@@ -9724,6 +9812,22 @@
         "name": "紧急救援曲调",
         "desc": "特定秘纹突破所需的素材",
         "literary": "汹涌的热浪扑面而来，\u000b窒息、压迫、恐惧，它们似是凝成了一只巨兽，\u000b带着吞噬一切的决绝紧紧追赶着所有人。\u000b面前的身影，隔绝出一片冷静的空间——\n别回头，只管往前看。",
+        "type": "DiscLimitBreak",
+        "rarity": "SSR"
+    },
+    "224070": {
+        "id": 224070,
+        "name": "乐在其中曲调",
+        "desc": "特定秘纹突破所需的素材",
+        "literary": "无论是嘈杂的工地，还是忙碌的餐厅，\n抑或人来人往的柜台、微醺的梦中……\n那些与汗水相伴的季节早已远去。\n身后两个小小的身影，已成了了不起的旅人。\n如今的屋檐下，又多了一位新的家人。\n回望这一切，少女如是说道——\n她们的笑容，便是我的幸福。\n为了重要之人而奔波。\n乐在其中。",
+        "type": "DiscLimitBreak",
+        "rarity": "SSR"
+    },
+    "224071": {
+        "id": 224071,
+        "name": "欢迎回家曲调",
+        "desc": "特定秘纹突破所需的素材",
+        "literary": "推开协会之家大门的前一秒，\n枫才意识到，自己一路上念着的，\n原来只是那句再熟悉不过的——\n\"欢迎回家。\"",
         "type": "DiscLimitBreak",
         "rarity": "SSR"
     },
@@ -13018,6 +13122,238 @@
     "512043": {
         "id": 512043,
         "name": "顺风领域",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512101": {
+        "id": 512101,
+        "name": "碎红回旋",
+        "desc": "",
+        "literary": "",
+        "type": "SpecificPotential",
+        "rarity": "SSR"
+    },
+    "512102": {
+        "id": 512102,
+        "name": "红叶层叠",
+        "desc": "",
+        "literary": "",
+        "type": "SpecificPotential",
+        "rarity": "SSR"
+    },
+    "512103": {
+        "id": 512103,
+        "name": "红叶纷飞",
+        "desc": "",
+        "literary": "",
+        "type": "SpecificPotential",
+        "rarity": "SSR"
+    },
+    "512104": {
+        "id": 512104,
+        "name": "炽红回响",
+        "desc": "",
+        "literary": "",
+        "type": "SpecificPotential",
+        "rarity": "SSR"
+    },
+    "512105": {
+        "id": 512105,
+        "name": "魔刃淬火",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SSR"
+    },
+    "512106": {
+        "id": 512106,
+        "name": "魔刃共鸣",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512107": {
+        "id": 512107,
+        "name": "炽热追击",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512108": {
+        "id": 512108,
+        "name": "炽红变式",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SSR"
+    },
+    "512109": {
+        "id": 512109,
+        "name": "炽红气势",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512110": {
+        "id": 512110,
+        "name": "层林尽染",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512111": {
+        "id": 512111,
+        "name": "姐姐的心愿",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SSR"
+    },
+    "512112": {
+        "id": 512112,
+        "name": "姐姐的从容",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512113": {
+        "id": 512113,
+        "name": "姐姐的守备",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512121": {
+        "id": 512121,
+        "name": "轮转不息",
+        "desc": "",
+        "literary": "",
+        "type": "SpecificPotential",
+        "rarity": "SSR"
+    },
+    "512122": {
+        "id": 512122,
+        "name": "回旋激荡",
+        "desc": "",
+        "literary": "",
+        "type": "SpecificPotential",
+        "rarity": "SSR"
+    },
+    "512123": {
+        "id": 512123,
+        "name": "飞火连携",
+        "desc": "",
+        "literary": "",
+        "type": "SpecificPotential",
+        "rarity": "SSR"
+    },
+    "512124": {
+        "id": 512124,
+        "name": "绯红交错",
+        "desc": "",
+        "literary": "",
+        "type": "SpecificPotential",
+        "rarity": "SSR"
+    },
+    "512125": {
+        "id": 512125,
+        "name": "魔刃溢出",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SSR"
+    },
+    "512126": {
+        "id": 512126,
+        "name": "转幅提升",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512127": {
+        "id": 512127,
+        "name": "回旋共振",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512128": {
+        "id": 512128,
+        "name": "飞红回刺",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SSR"
+    },
+    "512129": {
+        "id": 512129,
+        "name": "光芒四射",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512130": {
+        "id": 512130,
+        "name": "先头鼓舞",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512131": {
+        "id": 512131,
+        "name": "姐姐的鼓励",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SSR"
+    },
+    "512132": {
+        "id": 512132,
+        "name": "姐姐的庇护",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512133": {
+        "id": 512133,
+        "name": "枫林如火",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512141": {
+        "id": 512141,
+        "name": "轮转·全开",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512142": {
+        "id": 512142,
+        "name": "轮转·平息",
+        "desc": "",
+        "literary": "",
+        "type": "Potential",
+        "rarity": "SR"
+    },
+    "512143": {
+        "id": 512143,
+        "name": "轮转·续刃",
         "desc": "",
         "literary": "",
         "type": "Potential",
@@ -20428,6 +20764,14 @@
         "name": "露营野炊套",
         "desc": "「优叶」喜爱的家具，用于布置魔王之塔",
         "literary": "呼……呼……好烫！露营的时候怎么能少了烤棉花糖？",
+        "type": "DormFurniture",
+        "rarity": "SSR"
+    },
+    "710017": {
+        "id": 710017,
+        "name": "零食架",
+        "desc": "「枫」喜爱的家具，用于布置魔王之塔",
+        "literary": "架子里总是满满当当，零食就好像是自己长出来的一样~",
         "type": "DormFurniture",
         "rarity": "SSR"
     },
